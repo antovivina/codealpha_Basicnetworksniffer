@@ -20,11 +20,8 @@ The objective of this project is to capture and analyze network packets using Py
 
 ## Sample Output
 
-Source IP: 192.168.1.8
+<img width="1422" height="575" alt="image" src="https://github.com/user-attachments/assets/a9e096d4-6727-4aa4-aa64-2257c6e4781a" />
 
-Destination IP: 192.168.1.1
-
-Protocol: TCP (6)
 
 ## Findings
 
