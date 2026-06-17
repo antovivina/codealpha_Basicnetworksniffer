@@ -7,6 +7,7 @@ def packet_callback(packet):
         print("Source IP:", packet["IP"].src)
         print("Destination IP:", packet["IP"].dst)
         print("Protocol:", packet["IP"].proto)
+    if packet.haslayer("Raw"):
         print("Payload:", packet["Raw"].load)
 
     print(packet.summary())
